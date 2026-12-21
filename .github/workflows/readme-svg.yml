@@ -1,0 +1,41 @@
+name: Update profile SVGs
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 3 * * 1'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-svg
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile
+        uses: actions/checkout@v4
+      - name: Checkout SVG generator
+        uses: actions/checkout@v4
+        with:
+          repository: jihoo12/github-readme-svg
+          ref: 2d83ce7ad5012924e1bae69cd197ebeba93d075c
+          path: .upstream-readme-svg
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate
+        run: python scripts/generate_profile.py --upstream .upstream-readme-svg --user "${{ github.repository_owner }}"
+      - name: Commit changed SVGs
+        run: |
+          git add assets/terminal.svg assets/contrib-grid.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore: update profile SVGs"
+            git push
+          fi

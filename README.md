@@ -1,58 +1,37 @@
-Hi 👋 My name is Maxim
-============================
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="MaxainNN — Java backend developer">
+</p>
 
-<img src="images/sakura.gif" alt="sakura">
+## About
 
-I'm a Java Developer
-------------------
+Java backend developer with a background in QA automation. I work with Spring-based services, databases and messaging systems.
 
-### About Me
+Currently exploring distributed systems, Java concurrency and AI-assisted development — LLMs, RAG, MCP and coding agents.
 
-I enjoy coding in Java and Python. I also love watching movies, TV shows, and anime; playing games; listening to music; and reading books. I'm passionate about exploring new technologies in cloud computing and AI.
+## Stack
 
-- 🎓 **Education:** I hold a bachelor’s degree in Operation of Transport and Technological Machines and Complexes, as well as a Java Developer diploma.
-- 💼 **Experience:** I have about 2.5 years of experience in Java development and automation testing.
-- 🚀 **Projects:** I’m working on several personal projects, including applications with UI testing foundations in Java.
-- 🌱 **Goals:** My goal is to grow into a developer with strong expertise in cloud computing and artificial intelligence.
+| Area | Technologies |
+| :--- | :--- |
+| Backend | Java · Spring Boot · MyBatis · Hibernate · Maven |
+| Data & messaging | PostgreSQL · Kafka · Redis |
+| Infrastructure | Docker · Kubernetes · GitLab CI |
+| Testing | JUnit · Selenium · Postman |
+| Exploring | Python · LLM engineering · RAG · MCP |
 
-## Tools I have used and learned
+## Activity
 
+<p align="center">
+  <img src="./assets/contrib-grid.svg" width="100%" alt="GitHub contributions over the last year">
+</p>
 
-|                                                                      Java                                                                      |                                                                        Maven                                                                        |                                                                    Gradle                                                                     |                                                                             Spring Boot                                                                             |                                                                                  JUnit 5                                                                                    |                                                                       Selenium                                                                        |
-|:----------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------:|
-| <a href="https://www.java.com/en/" target="_blank" rel="noreferrer"><img src="images/java_icon_n.png" width="40" height="40" alt="Java" /></a> | <a href="https://maven.apache.org/" target="_blank" rel="noreferrer"><img src="images/maven_icon_new.png" width="40" height="40" alt="Maven" /></a> | <a href="https://gradle.org/" target="_blank" rel="noreferrer"><img src="images/gradle_icon.svg" width="40" height="40" alt="Gradle" /></a>   | <a href="https://spring.io/projects/spring-boot" target="_blank" rel="noreferrer"><img src="images/spring_icon.png" width="40" height="40" alt="Spring Boot" /></a> | <a href="https://junit.org/junit5/docs/current/user-guide/" target="_blank" rel="noreferrer"><img src="images/junit_icon_true.svg" width="40" height="40" alt="JUnit" /></a> | <a href="https://www.selenium.dev/" target="_blank" rel="noreferrer"><img src="images/selenium_icon.svg" width="40" height="40" alt="Selenium" /></a> |
+## Beyond code
 
-|                                                                      Python                                                                      |                                                                            Pytest                                                                           |                                                                            Tensorflow                                                                             |                                                                        Scikit-learn                                                                        |
-:------------------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------:|
-| <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="images/python_icon.svg" width="40" height="40" alt="Python" /></a> |  <a href="https://docs.pytest.org/en/stable/" target="_blank" rel="noreferrer"><img src="images/pytest_icon.svg" width="40" height="40" alt="Pytest" /></a>  | <a href="https://www.tensorflow.org/guide/core/mlp_core" target="_blank" rel="noreferrer"><img src="images/tf.png" width="40" height="40" alt="Tensorflow" /></a> | <a href="https://scikit-learn.org/stable/index.html" target="_blank" rel="noreferrer"><img src="images/skl.png" width="60" height="40" alt="Scikit" /></a> |
+Music, games, anime and films.
 
-|                                                                      Postman                                                                       |                                                                       Allure Report                                                                       |                                                                       JMeter                                                                        |                                                                       Jenkins                                                                       |                                                                        Gitlab                                                                        |                                                                       Postgres                                                                        |
-|:--------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------:|
-| <a href="https://www.postman.com/" target="_blank" rel="noreferrer"><img src="images/postman_icon.svg" width="40" height="40" alt="Postman" /></a> |   <a href="https://allurereport.org/" target="_blank" rel="noreferrer"><img src="images/allure_r.png" width="40" height="40" alt="AllureReport" /></a>    | <a href="https://jmeter.apache.org/" target="_blank" rel="noreferrer"><img src="images/icons8-maven.png" width="40" height="40" alt="JMeter" /></a> | <a href="https://www.jenkins.io/" target="_blank" rel="noreferrer"><img src="images/jenkins_icon_n.svg" width="40" height="40" alt="Jenkins" /></a> | <a href="https://gitlab.com/MaxainNN" target="_blank" rel="noreferrer"><img src="images/gitlab_icon.webp" width="40" height="40" alt="Gitlab" /></a> | <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="images/postgr_icon.png" width="40" height="40" alt="Postgres" /></a> |
-|                                                                     **Docker**                                                                     |                                                                        **Swagger**                                                                        |                                                                      **Kafka**                                                                      |                                                                      **Redis**                                                                      |                                                                     **Grafana**                                                                      |                                                                    **Kubernetes**                                                                     |
-|  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="images/docker_icon.svg" width="40" height="40" alt="Docker" /></a>   | <a href="https://swagger.io/tools/swagger-ui/" target="_blank" rel="noreferrer"><img src="images/swagger.svg" width="40" height="40" alt="Swagger" /></a> |   <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"><img src="images/kafka_icon.svg" width="40" height="40" alt="Kafka" /></a>   |       <a href="https://redis.io/" target="_blank" rel="noreferrer"><img src="images/redis_cion.svg" width="40" height="40" alt="Redis" /></a>       |    <a href="https://grafana.com/" target="_blank" rel="noreferrer"><img src="images/grafana_icon.png" width="40" height="40" alt="Grafana" /></a>    |   <a href="https://kubernetes.io/" target="_blank" rel="noreferrer"><img src="images/kubernetes.png" width="40" height="40" alt="Kubernetes" /></a>   |
+[Spotify](https://open.spotify.com/user/31ytrz4yuqfh6tzmh47qeop2sjky) · [Shikimori](https://shikimori.one/IMax-kun)
 
+## Contact
 
-## For good mood
+[Telegram](https://t.me/maxain) · [Bluesky](https://bsky.app/profile/maxain.bsky.social) · [Email](mailto:imenolys23@gmail.com) · [GitLab](https://gitlab.com/MaxainNN)
 
-|Spotify|Shikimori|
-|:--:|:-----:|
-|<a href="https://open.spotify.com/user/31ytrz4yuqfh6tzmh47qeop2sjky" target="_blank" rel="noreferrer"><img src="images/spotify_icon.png" width="40" height="40" alt="Spotify"></a>| <a href="https://shikimori.one/IMax-kun" target="_blank" rel="noreferrer"><img src="images/shikimori-icon.png" width="40" height="40" alt="Shikimori"></a> |
-
-## You can find me on
-
-| BlueSky | Telegram | Gmail | Linkedin |
-|:-------:|:--------:|:-----:|:--------:|
-|<a href="https://bsky.app/profile/maxain.bsky.social" target="blank"><img align="center" src="images/bluesky_icon.webp" alt="bs_icon" height="40" width="40" /></a>|<a href="https://t.me/maxain" target="blank"><img align="center" src="images/tg_n_icon.webp" alt="tg_icon" height="40" width="40" /></a>|<a href="mailto:imenolys23@gmail.com" target="blank"><img align="center" src="images/gmail_icon.svg" alt="gmail_icon" height="40" width="40" /></a>|<a href="https://www.linkedin.com/in/#/" target="blank"><img align="center" src="images/linkedin_icon.svg" alt="linkedin_icon" height="40" width="40" /></a>|
-
-
-## Statistics
-
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MaxainNN&theme=merko)
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MaxainNNo&theme=merko)
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MaxainNN&theme=merko)
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MaxainNN&theme=merko)
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MaxainNN&theme=merko)
-![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MaxainNN&theme=merko)
-
+<sub>SVGs based on <a href="https://github.com/jihoo12/github-readme-svg">github-readme-svg</a>, customized in monochrome.</sub>
