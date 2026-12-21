@@ -12,11 +12,11 @@ Currently exploring distributed systems, Java concurrency and AI-assisted develo
 
 | Area | Technologies |
 | :--- | :--- |
-| Backend | Java · Spring Boot · MyBatis · Hibernate · Maven |
-| Data & messaging | PostgreSQL · Kafka · Redis |
-| Infrastructure | Docker · Kubernetes · GitLab CI |
-| Testing | JUnit · Selenium · Postman |
-| Exploring | Python · LLM engineering · RAG · MCP |
+| Backend | <img src="./assets/icons/java.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Java &nbsp;·&nbsp; <img src="./assets/icons/spring.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Spring Boot &nbsp;·&nbsp; <img src="./assets/icons/mybatis.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;MyBatis &nbsp;·&nbsp; <img src="./assets/icons/hibernate.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Hibernate &nbsp;·&nbsp; <img src="./assets/icons/maven.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Maven |
+| Data & messaging | <img src="./assets/icons/postgresql.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;PostgreSQL &nbsp;·&nbsp; <img src="./assets/icons/kafka.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Kafka &nbsp;·&nbsp; <img src="./assets/icons/redis.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Redis |
+| Infrastructure | <img src="./assets/icons/docker.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Docker &nbsp;·&nbsp; <img src="./assets/icons/kubernetes.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Kubernetes &nbsp;·&nbsp; <img src="./assets/icons/gitlab.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;GitLab CI |
+| Testing | <img src="./assets/icons/junit.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;JUnit &nbsp;·&nbsp; <img src="./assets/icons/selenium.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Selenium &nbsp;·&nbsp; <img src="./assets/icons/postman.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Postman |
+| Exploring | <img src="./assets/icons/python.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Python &nbsp;·&nbsp; <img src="./assets/icons/opencode.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;OpenCode &nbsp;·&nbsp; <img src="./assets/icons/codex.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Codex &nbsp;·&nbsp; <img src="./assets/icons/langfuse.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Langfuse &nbsp;·&nbsp; <img src="./assets/icons/lmstudio.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;LM Studio &nbsp;·&nbsp; <img src="./assets/icons/mcp.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;MCP |
 
 ## Activity
 
@@ -28,10 +28,10 @@ Currently exploring distributed systems, Java concurrency and AI-assisted develo
 
 Music, games, anime and films.
 
-[Spotify](https://open.spotify.com/user/31ytrz4yuqfh6tzmh47qeop2sjky) · [Shikimori](https://shikimori.one/IMax-kun)
+<a href="https://open.spotify.com/user/31ytrz4yuqfh6tzmh47qeop2sjky"><img src="./assets/icons/spotify.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Spotify</a> &nbsp;·&nbsp; <a href="https://shikimori.one/IMax-kun"><img src="./assets/icons/shikimori.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Shikimori</a>
 
 ## Contact
 
-[Telegram](https://t.me/maxain) · [Bluesky](https://bsky.app/profile/maxain.bsky.social) · [Email](mailto:imenolys23@gmail.com) · [GitLab](https://gitlab.com/MaxainNN)
+<a href="https://t.me/maxain"><img src="./assets/icons/telegram.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Telegram</a> &nbsp;·&nbsp; <a href="https://bsky.app/profile/maxain.bsky.social"><img src="./assets/icons/bluesky.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Bluesky</a> &nbsp;·&nbsp; <a href="mailto:imenolys23@gmail.com"><img src="./assets/icons/email.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;Email</a> &nbsp;·&nbsp; <a href="https://gitlab.com/MaxainNN"><img src="./assets/icons/gitlab.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;GitLab</a>
 
 <sub>SVGs based on <a href="https://github.com/jihoo12/github-readme-svg">github-readme-svg</a>, customized in monochrome.</sub>
