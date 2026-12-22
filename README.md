@@ -25,10 +25,12 @@ Interested in distributed systems, Java concurrency and AI-assisted development 
 Music, games, anime and films.
 
 <p align="center">
-  <a href="https://open.spotify.com/user/31ytrz4yuqfh6tzmh47qeop2sjky"><img src="./assets/music.svg" width="100%" alt="Spotify profile — animated equalizer"></a>
+  <a href="https://open.spotify.com/user/31ytrz4yuqfh6tzmh47qeop2sjky"><img src="./assets/music.svg" width="100%" alt="Spotify profile — animated equalizer and favorite artists: The Beatles, Alice in Chains, Pearl Jam, Nirvana, Slowdive, Deep Purple"></a>
 </p>
 
-<a href="https://shikimori.one/IMax-kun"><img src="./assets/icons/shikimori.svg" width="44" height="44" align="absmiddle" alt="" />&nbsp;Shikimori</a>
+<p align="center">
+  <a href="https://shikimori.io/IMax-kun"><img src="./assets/shikimori.svg" width="100%" alt="Shikimori profile — Ghost in the Shell, anime archive"></a>
+</p>
 
 ## Contact
 
