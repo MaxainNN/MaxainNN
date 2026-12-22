@@ -34,6 +34,8 @@ Music, games, anime and films.
 
 ## Contact
 
-<a href="https://t.me/maxain"><img src="./assets/icons/telegram.svg" width="44" height="44" align="absmiddle" alt="" />&nbsp;Telegram</a> &nbsp;·&nbsp; <a href="https://bsky.app/profile/maxain.bsky.social"><img src="./assets/icons/bluesky.svg" width="44" height="44" align="absmiddle" alt="" />&nbsp;Bluesky</a> &nbsp;·&nbsp; <a href="mailto:imenolys23@gmail.com"><img src="./assets/icons/email.svg" width="44" height="44" align="absmiddle" alt="" />&nbsp;Email</a> &nbsp;·&nbsp; <a href="https://gitlab.com/MaxainNN"><img src="./assets/icons/gitlab.svg" width="44" height="44" align="absmiddle" alt="" />&nbsp;GitLab</a>
+<p align="center">
+  <a href="https://t.me/maxain"><img src="./assets/contact/telegram.svg" width="24.8%" alt="Telegram"></a><a href="https://bsky.app/profile/maxain.bsky.social"><img src="./assets/contact/bluesky.svg" width="24.8%" alt="Bluesky"></a><a href="mailto:imenolys23@gmail.com"><img src="./assets/contact/email.svg" width="24.8%" alt="Email"></a><a href="https://gitlab.com/MaxainNN"><img src="./assets/contact/gitlab.svg" width="24.8%" alt="GitLab"></a>
+</p>
 
 <sub>SVGs based on <a href="https://github.com/jihoo12/github-readme-svg">github-readme-svg</a>, customized in monochrome.</sub>
